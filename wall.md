@@ -1,3 +1,5 @@
+FOUR LEGS GOOD, TWO LEGS BAD
+
 THE SEVEN COMMANDMENTS
 
 1. Whatever goes upon two legs is an enemy.
